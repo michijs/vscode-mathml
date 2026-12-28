@@ -40,14 +40,14 @@
     "typescript"
   ],
   "devDependencies": {
-    "@mdn/browser-compat-data": "8.1.11",
-    "@michijs/shared-configs": "0.0.38",
+    "@mdn/browser-compat-data": "8.1.14",
+    "@michijs/shared-configs": "0.0.39",
     "@vscode/vsce": "4.1.1",
     "@vscode/web-custom-data": "0.6.4",
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "change-package-name": "1.0.5",
     "compute-baseline": "0.5.0",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vscode-html-languageservice": "5.6.2"
   },
   "contributes": {
